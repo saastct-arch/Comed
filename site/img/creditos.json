@@ -48,9 +48,27 @@
   "licenca": "CC0 (domínio público)"
  },
  {
+  "arquivo": "img/esp-cardiologia.jpg",
+  "autor": null,
+  "fonte": "Imagem enviada pelo cliente; origem e licença a confirmar antes de publicar",
+  "licenca": "A confirmar"
+ },
+ {
+  "arquivo": "img/esp-endocrinologia.jpg",
+  "autor": null,
+  "fonte": "Imagem enviada pelo cliente; origem e licença a confirmar antes de publicar",
+  "licenca": "A confirmar"
+ },
+ {
   "arquivo": "img/esp-psiquiatria.jpg",
-  "autor": "Direct Media",
-  "fonte": "https://stocksnap.io/photo/doctor-patient-7NQJS4WWQW",
-  "licenca": "CC0 (domínio público)"
+  "autor": null,
+  "fonte": "Imagem enviada pelo cliente; origem e licença a confirmar antes de publicar",
+  "licenca": "A confirmar"
+ },
+ {
+  "arquivo": "img/esp-dermatologia.jpg",
+  "autor": null,
+  "fonte": "Imagem enviada pelo cliente; origem e licença a confirmar antes de publicar",
+  "licenca": "A confirmar"
  }
 ]
