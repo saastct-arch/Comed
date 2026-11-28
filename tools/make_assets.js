@@ -1,7 +1,7 @@
 // Gera favicons, ícones do app, manifesto, robots.txt, sitemap.xml e a imagem de compartilhamento (Open Graph).
 // Uso, na raiz do repositório: node tools/make_assets.js   (requer playwright e acesso ao Google Fonts)
 const {chromium}=require('playwright');const fs=require('fs');
-const BASE='https://comed-ipatinga.vercel.app';
+const BASE='https://clinicacomed.vercel.app';
 const X=JSON.parse(fs.readFileSync('tools/cross-paths.json','utf8'));
 const sym=fs.readFileSync('site/assets/logo/comed-simbolo.svg','utf8');
 const CROSS=sym.match(/<path d="([^"]+)"/)[1];
